@@ -15,6 +15,18 @@
 - 🦖 Fã de carteirinha do **Godzilla**: a revolta do planeta quando a dor é grande demais
 - 💼 Aberto a oportunidades em desenvolvimento e suporte técnico
 
+### 🚀 Projeto em destaque
+
+#### 🧬 [Linux Symbiont](https://github.com/abraaoxlucas45-hue/linux-symbiont-)
+
+HIDS (sistema de detecção de intrusão) leve e watchdog autorregenerativo para Linux, escrito em **Python** sem dependências externas:
+
+- 🛡️ Reinicia automaticamente serviços críticos do `systemd` que caem, com limite anti-loop
+- 🔍 Monitora a integridade de arquivos sensíveis com **SHA-256**
+- 🌐 Vigia portas TCP abertas e alerta sobre portas inesperadas
+- 🌡️ Alerta de superaquecimento lendo as zonas térmicas do sistema
+- 🔒 100% transparente e auditável — zero propagação, zero furtividade contra o dono
+
 ### Tecnologias
 
 <p>
