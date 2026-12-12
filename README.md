@@ -12,7 +12,6 @@
 - 💻 Trabalho com **desenvolvimento web** e **Python**
 - 🔧 Também sou técnico em informática: montagem, manutenção e suporte
 - 🌱 Sempre aprendendo — tecnologia é o que me move
-- 🦖 Fã de carteirinha do **Godzilla**: a revolta do planeta quando a dor é grande demais
 - 💼 Aberto a oportunidades em desenvolvimento e suporte técnico
 
 ### 🚀 Projeto em destaque
