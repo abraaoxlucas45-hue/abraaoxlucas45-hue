@@ -34,6 +34,10 @@ Gateway HTTP **Model Context Protocol (MCP)** em Python (`aiohttp`) com seguran�
 
 Cockpit de telemetria de host Linux em **Rust** + Axum com superfície declarativa A2UI 1.0: métricas lidas direto do `/proc`, catálogo fechado de funções e matriz de capacidades por chamador, com ações sensíveis exigindo ativação do usuário.
 
+#### ⚡ [Hyprland Dotfiles](https://github.com/abraaoxlucas45-hue/hyprland-dotfiles)
+
+Dotfiles do **Arch Linux** com **Hyprland 0.57** configurado em Lua: visual neon/dark coeso, tema que sincroniza as cores com o wallpaper, Waybar personalizada com centro de notificações e contador de atualizações, menus utilitários rápidos e instalador com backup automático das configurações existentes.
+
 ### Tecnologias
 
 <p>
