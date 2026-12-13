@@ -38,6 +38,10 @@ Cockpit de telemetria de host Linux em **Rust** + Axum com superfície declarati
 
 Dotfiles do **Arch Linux** com **Hyprland 0.57** configurado em Lua: visual neon/dark coeso, tema que sincroniza as cores com o wallpaper, Waybar personalizada com centro de notificações e contador de atualizações, menus utilitários rápidos e instalador com backup automático das configurações existentes.
 
+#### 🎨 [OutlineChroma Horizon](https://github.com/abraaoxlucas45-hue/outlinechroma-horizon)
+
+Icon pack Android **open-source e gratuito** para telas AMOLED: **210 ícones vetoriais** desenhados à mão, traços titânio com detalhes neon coral sobre preto puro, wallpaper exclusivo e pipeline de build do APK em **Python**, sem Gradle. Compatível com Niagara, Nova, Lawnchair e outros launchers — download nas Releases do repositório.
+
 ### Tecnologias
 
 <p>
