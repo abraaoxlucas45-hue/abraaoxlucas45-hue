@@ -42,6 +42,10 @@ Dotfiles do **Arch Linux** com **Hyprland 0.57** configurado em Lua: visual neon
 
 Icon pack Android **open-source e gratuito** para telas AMOLED: **210 ícones vetoriais** desenhados à mão, traços titânio com detalhes neon coral sobre preto puro, wallpaper exclusivo e pipeline de build do APK em **Python**, sem Gradle. Compatível com Niagara, Nova, Lawnchair e outros launchers — download nas Releases do repositório.
 
+#### 🖤 [Wayland AI Pet](https://github.com/abraaoxlucas45-hue/wayland-ai-pet)
+
+Companheiro de IA para desktop **Wayland/Hyprland** em **GTK4** com layer-shell: sprite animado flutuando na tela, balãozinho de fala neon, clique para carinho e ponte segura **MCP** com uma VM isolada — o corpo visual da Annabell no meu Atlas.
+
 ### Tecnologias
 
 <p>
